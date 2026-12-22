@@ -1,0 +1,5 @@
+Put your product photos in this folder.
+Then in index.html write, for example:  photo: "photos/pink-set.jpg"
+
+Photo tips: daylight near a window, plain background, square shape.
+Keep each photo under about 300 KB so the site loads fast.
