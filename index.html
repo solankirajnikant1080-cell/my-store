@@ -1,4 +1,3 @@
-<!doctype html>
 <html lang="en-IN">
 <head>
 <meta charset="utf-8">
@@ -62,29 +61,62 @@ const SHOP = {
      occasion: optional tag like "Wedding", "Haldi", "Festive", "Daily wear".
      sizes: true asks the customer for a bangle size.                        */
   products: [
-    { name: "Navy Mirror Set", category: "Bangles", occasion: "Festive", price: 699, sizes: true,
-      about: "Hand-embroidered navy bangles with mirror & bead work", photo: "photos/navy-mirror-bangles.webp", colours: ["#1a237e", "#e8a33d", "#ec407a"] },
-    { name: "Rani Pink Set", category: "Bangles", occasion: "Festive", price: 499, sizes: true,
-      about: "12 bangles in pink and gold", photo: "", colours: ["#c2185b", "#e8a33d", "#f06292"] },
-    { name: "Haldi Set", category: "Bangles", occasion: "Haldi", price: 449, sizes: true,
-      about: "Sunny yellow set for haldi", photo: "", colours: ["#f9a825", "#fdd835", "#ef6c00"] },
-    { name: "Peacock Set", category: "Bangles", occasion: "Festive", price: 599, sizes: true,
-      about: "Teal, blue and gold", photo: "", colours: ["#00796b", "#1565c0", "#c9a227"] },
-    { name: "Bridal Red Set", category: "Bangles", occasion: "Wedding", price: 899, sizes: true,
-      about: "Wedding set in red and gold", photo: "", colours: ["#b71c1c", "#c9a227", "#b71c1c"] },
-    { name: "Gulabi Jhumka", category: "Earrings", occasion: "Festive", price: 299, sizes: false,
-      about: "Light thread jhumkas", photo: "", colours: ["#c2185b", "#c9a227"] },
-    { name: "Festive Necklace", category: "Necklaces", occasion: "Wedding", price: 649, sizes: false,
-      about: "Beads with a round pendant", photo: "", colours: ["#2e7d32", "#c9a227"] }
+    { name: "Royal Blue Mirror Set", category: "Bangles", occasion: "Festive", price: 0, sizes: true,
+      about: "Royal blue thread bangles decorated with diamond mirror work, gold rings and white bead detailing.",
+      photo: "royal-blue-mirror.jpg", colours: ["#1a3fa0", "#e8c35a", "#ffffff"] },
+    { name: "Rani Pink Elephant Set", category: "Bangles", occasion: "Wedding", price: 0, sizes: true,
+      about: "Magenta thread bangles featuring hand-embroidered white elephants, green accents and pearl borders.",
+      photo: "rani-pink-elephant.jpg", colours: ["#c2185b", "#6d8c3e", "#f5e6d3"] },
+    { name: "Blue Peacock Mirror Set", category: "Bangles", occasion: "Festive", price: 0, sizes: true,
+      about: "Deep blue bangles with a mirror-work peacock motif, pearl lines and classic diamond borders.",
+      photo: "blue-peacock-mirror.jpg", colours: ["#123c8c", "#e8c35a", "#ffffff"] },
+    { name: "Pink Peacock Mirror Set", category: "Bangles", occasion: "Wedding", price: 0, sizes: true,
+      about: "Bright pink bangles with an embroidered blue-gold peacock, diamond mirrors and festive thread work.",
+      photo: "pink-peacock-mirror.jpg", colours: ["#d81b60", "#e8a33d", "#1a237e"] },
+    { name: "Kaudi & Mirror Mix Set", category: "Bangles", occasion: "Daily wear", price: 0, sizes: true,
+      about: "A playful stack of multicolour bangles with mirrors, embroidery and natural cowrie shells.",
+      photo: "kaudi-mirror-mix.jpg", colours: ["#c2185b", "#f9a825", "#2e7d32"] },
+    { name: "Black Kaudi Silver Set", category: "Bangles", occasion: "Festive", price: 0, sizes: true,
+      about: "Bold black bangles with silver beads, mirrors and cowrie shells for a festive Indo-western look.",
+      photo: "black-kaudi-silver.jpg", colours: ["#212121", "#bdbdbd", "#f5f5f5"] },
+    { name: "Royal Purple Mirror Set", category: "Bangles", occasion: "Wedding", price: 0, sizes: true,
+      about: "Purple thread bangles with antique gold diamond mirrors and round kundan-style motifs.",
+      photo: "royal-purple-mirror.jpg", colours: ["#4a148c", "#c9a227", "#e0e0e0"] },
+    { name: "Cream Bloom Set", category: "Bangles", occasion: "Festive", price: 0, sizes: true,
+      about: "Off-white bangles with colourful bead rings, mirror-work arcs and embroidered green leaves.",
+      photo: "cream-bloom-set.jpg", colours: ["#f5efe6", "#00897b", "#e91e63"] },
+    { name: "Blue & Pink Wave Set", category: "Bangles", occasion: "Festive", price: 0, sizes: true,
+      about: "Contrasting royal blue and pink bangles with silver wave thread and diamond mirror borders.",
+      photo: "blue-pink-wave.jpg", colours: ["#1565c0", "#d81b60", "#c0c0c0"] },
+    { name: "Green Swan Heritage Set", category: "Bangles", occasion: "Wedding", price: 0, sizes: true,
+      about: "Emerald green and maroon bangles featuring embroidered swans and birds with gold coin borders.",
+      photo: "green-swan-heritage.jpg", colours: ["#1b5e20", "#7b1f36", "#c9a227"] },
+    { name: "Red Green Elephant Set", category: "Bangles", occasion: "Haldi", price: 0, sizes: true,
+      about: "Red and green festive bangles with embroidered elephants, mirrors and cute white bead clusters.",
+      photo: "red-green-elephant.jpg", colours: ["#b71c1c", "#2e7d32", "#f5efe6"] },
+    { name: "Ivory Teal Mirror Set", category: "Bangles", occasion: "Festive", price: 0, sizes: true,
+      about: "Cream and teal bangles with colourful rings, mirror flowers and green leaf motifs.",
+      photo: "ivory-teal-mirror.jpg", colours: ["#f5efe6", "#00695c", "#e91e63"] },
+    { name: "Pink Purple Kaudi Charm Set", category: "Bangles", occasion: "Festive", price: 0, sizes: true,
+      about: "Magenta, purple and white bangles with mirror work, paired with playful pink pom-poms, cowrie shells and cute animal charms.",
+      photo: "pink-purple-kaudi-charms.jpg", colours: ["#e91e63", "#6a1b9a", "#f5efe6"] },
+    { name: "Marigold Red Paisley Set", category: "Bangles", occasion: "Festive", price: 0, sizes: true,
+      about: "Marigold yellow, red and ivory bangles featuring embroidered paisley motifs, diamond mirrors and white pearl borders.",
+      photo: "marigold-red-paisley.jpg", colours: ["#f9a825", "#b71c1c", "#f5efe6"] },
+    { name: "Navy Multicolor Mirror Set", category: "Bangles", occasion: "Festive", price: 0, sizes: true,
+      about: "Navy blue bangles featuring colourful mirror diamonds, pink-white lotus motifs and gold bead borders.",
+      photo: "navy-multicolor-mirror.jpg", colours: ["#1a237e", "#e91e63", "#fdd835"] },
+    { name: "Rani Pink Bird & Elephant Set", category: "Bangles", occasion: "Wedding", price: 0, sizes: true,
+      about: "Rani pink bangles featuring hand-embroidered elephants and a green bird motif, framed by diamond mirrors, traditional threadwork and pearl trim.",
+      photo: "rani-pink-bird-elephant.jpg", colours: ["#d81b60", "#2e7d32", "#f5efe6"] }
   ],
 
-  // Replace these with real customer reviews when you have them
   reviews: [
-    { name: "Customer Name", item: "Navy Mirror Set", rating: 5,
+    { name: "Customer Name", item: "Royal Blue Mirror Set", rating: 5,
       text: "Matched my outfit perfectly! Great finishing and quick delivery." },
-    { name: "Customer Name", item: "Rani Pink Set", rating: 5,
+    { name: "Customer Name", item: "Rani Pink Elephant Set", rating: 5,
       text: "Very neat handwork and super comfortable to wear all day." },
-    { name: "Customer Name", item: "Haldi Set", rating: 5,
+    { name: "Customer Name", item: "Green Swan Heritage Set", rating: 5,
       text: "Loved the colours and packaging. Will definitely order again." }
   ],
 
@@ -502,7 +534,7 @@ const picked = {};
 let filter = "All";
 function matchFilter(p) {
   if (filter === "All") return true;
-  if (filter === "Under ₹600") return p.price <= 600;
+  if (filter === "Under ₹600") return p.price > 0 && p.price <= 600;
   return p.category === filter || p.occasion === filter;
 }
 function renderProducts() {
@@ -513,7 +545,9 @@ function renderProducts() {
   $("#filters").innerHTML = uniqueChips.map((c) =>
     `<button class="chip" data-filter="${esc(c)}" aria-pressed="${c === filter}">${esc(c)}</button>`).join("");
   const shown = SHOP.products.map((p, i) => ({ p, i })).filter(({ p }) => matchFilter(p));
-  $("#grid").innerHTML = shown.length ? shown.map(({ p, i }) => `
+  $("#grid").innerHTML = shown.length ? shown.map(({ p, i }) => {
+    const hasPrice = p.price > 0;
+    return `
     <article class="card">
       <div class="pic">
         ${p.photo ? photoTag(p.photo, p.name) : drawing(p) + '<span class="tag">Sample</span>'}
@@ -522,20 +556,28 @@ function renderProducts() {
       <div class="info">
         <h3>${esc(p.name)}</h3><p>${esc(p.about)}</p>
         <div class="price-row">
-          <span class="price">${rupee(p.price)}</span>
-          ${maxOffer ? `<span class="offer-note">With offer: ${rupee(p.price * (1 - maxOffer.percent / 100))}</span>` : ""}
+          ${hasPrice
+            ? `<span class="price">${rupee(p.price)}</span>
+               ${maxOffer ? `<span class="offer-note">With offer: ${rupee(p.price * (1 - maxOffer.percent / 100))}</span>` : ""}`
+            : `<span class="offer-note" style="color:var(--berry)">Price on WhatsApp</span>`}
         </div>
         ${p.sizes ? `<div class="sizes" role="group" aria-label="Size for ${esc(p.name)}">${SHOP.bangleSizes.map((s) =>
           `<button class="size" data-i="${i}" data-size="${esc(s)}" aria-pressed="${picked[i] === s}">${esc(s)}</button>`).join("")}</div>` : ""}
-        <button class="btn" data-add="${i}">Add to bag</button>
+        ${hasPrice
+          ? `<button class="btn" data-add="${i}">Add to bag</button>`
+          : `<button class="btn wa" data-ask="${i}">Ask price on WhatsApp</button>`}
       </div>
-    </article>`).join("") : `<p class="sub">No items in this filter yet.</p>`;
+    </article>`;
+  }).join("") : `<p class="sub">No items in this filter yet.</p>`;
 }
 
 /* ---------- bag ---------- */
 let bag = [];
-try { bag = JSON.parse(localStorage.getItem("bag") || "[]").filter((l) => SHOP.products.some((p) => p.name === l.name)); } catch (e) {}
-const priceOf = (l) => SHOP.products.find((p) => p.name === l.name).price;
+try { bag = JSON.parse(localStorage.getItem("bag") || "[]").filter((l) => SHOP.products.some((p) => p.name === l.name && p.price > 0)); } catch (e) {}
+const priceOf = (l) => {
+  const p = SHOP.products.find((p) => p.name === l.name);
+  return p && p.price > 0 ? p.price : 0;
+};
 function totals() {
   const sub = bag.reduce((s, l) => s + priceOf(l) * l.qty, 0);
   let activeOffer = null;
@@ -632,6 +674,11 @@ document.addEventListener("click", (e) => {
     picked[d.i] = d.size;
     el.parentElement.classList.remove("need");
     [...el.parentElement.children].forEach((b) => b.setAttribute("aria-pressed", b === el));
+  } else if ("ask" in d) {
+    const p = SHOP.products[d.ask];
+    const size = p.sizes ? picked[d.ask] : "";
+    const msg = `Hi ${SHOP.brandName}! I want to know the price of "${p.name}"${size ? ` (Size ${size})` : ""}.`;
+    window.open(waLink(msg), "_blank", "noopener");
   } else if (d.add) {
     const p = SHOP.products[d.add], size = p.sizes ? picked[d.add] : "";
     if (p.sizes && !size) {
