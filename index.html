@@ -1,0 +1,674 @@
+<!doctype html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>d_craft_corner | Handmade Bangles &amp; Jewellery</title>
+<meta name="description" content="Handmade bangles and jewellery from Godhra. Pick your size, customise your set, and order on WhatsApp.">
+<meta name="theme-color" content="#7a1f45">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='11' fill='none' stroke='%237a1f45' stroke-width='6'/%3E%3Ccircle cx='16' cy='16' r='11' fill='none' stroke='%23e8a33d' stroke-width='2' stroke-dasharray='2 5'/%3E%3C/svg%3E">
+<style>
+  :root{
+    --berry:#7a1f45; --berry-dark:#54122f; --marigold:#e8a33d; --cream:#fdf7f0;
+    --card:#fff; --ink:#2a1a20; --muted:#75626a; --line:#eee0d6; --wa:#14744a;
+    --serif:Georgia,"Noto Serif","Times New Roman",serif;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth;scroll-padding-top:76px}
+  body{margin:0;font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--cream);color:var(--ink)}
+  h1,h2,h3{font-family:var(--serif);line-height:1.15;margin:0}
+  a{color:inherit}
+  button,input,select,textarea{font:inherit;color:inherit}
+  button{cursor:pointer}
+  .wrap{max-width:1100px;margin:0 auto;padding:0 18px}
+  .bar{background:var(--berry);color:#fff;text-align:center;font-size:.84rem;padding:8px 12px;display:flex;flex-wrap:wrap;justify-content:center;gap:6px 18px}
+  .bar b{color:#ffd98e}
+  header{position:sticky;top:0;z-index:20;background:rgba(253,247,240,.96);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+  header .wrap{display:flex;align-items:center;gap:20px;height:64px}
+  .logo{display:flex;align-items:center;gap:9px;font:700 1.3rem var(--serif);text-decoration:none;color:var(--berry)}
+  nav{display:flex;gap:18px;margin-left:auto;font-size:.94rem}
+  nav a{text-decoration:none}
+  .bag-btn{border:0;background:var(--berry);color:#fff;border-radius:999px;padding:9px 16px;font-weight:600;white-space:nowrap}
+  .bag-btn b{background:var(--marigold);color:var(--ink);border-radius:999px;padding:1px 8px;margin-left:6px;font-size:.82rem}
+
+  .hero{display:grid;grid-template-columns:1.05fr .95fr;gap:36px;align-items:center;padding:40px 18px 32px}
+  .eyebrow{display:inline-block;font-size:.8rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--berry);margin-bottom:10px}
+  .hero h1{font-size:clamp(2.1rem,6vw,3.6rem)}
+  .hero h1 em{color:var(--berry);font-style:italic}
+  .hero p{color:var(--muted);font-size:1.05rem;max-width:44ch}
+  .ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:20px}
+  .btn{display:inline-flex;justify-content:center;align-items:center;gap:8px;border:1.5px solid var(--berry);background:var(--berry);color:#fff;text-decoration:none;border-radius:999px;padding:10px 20px;font-weight:600;text-align:center}
+  .btn.ghost{background:transparent;color:var(--berry)}
+  .btn.wa{background:var(--wa);border-color:var(--wa)}
+  .btn.block{width:100%}
+  .art{border-radius:26px;overflow:hidden;background:#f7e4d6;aspect-ratio:4/3}
+  .art img,.pic img,.detail-gallery img,.story-art img{display:block;width:100%;height:100%;object-fit:cover;background:#f7e9df}
+
+  .highlights{display:flex;flex-wrap:wrap;justify-content:center;gap:10px 28px;border-block:1px solid var(--line);padding:13px 18px;font-weight:600;font-size:.92rem}
+  .highlights span::before{content:"✦";color:var(--marigold);margin-right:7px}
+  section.wrap{margin-top:54px}
+  .sub{color:var(--muted);margin:8px 0 20px}
+
+  .chips{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:20px}
+  .chip{border:1.5px solid var(--line);background:var(--card);border-radius:999px;padding:6px 14px;font-size:.9rem}
+  .chip[aria-pressed="true"]{background:var(--berry);border-color:var(--berry);color:#fff}
+
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:20px}
+  .card{background:var(--card);border-radius:18px;overflow:hidden;display:flex;flex-direction:column;box-shadow:0 1px 2px rgba(60,20,30,.08),0 8px 22px rgba(60,20,30,.06);cursor:pointer}
+  .pic{position:relative;aspect-ratio:1/1;background:#f7e9df;overflow:hidden}
+  .occ-tag{position:absolute;right:10px;top:10px;background:var(--berry);color:#fff;border-radius:999px;padding:2px 10px;font-size:.72rem;font-weight:600;z-index:2}
+  .info{padding:14px;display:flex;flex-direction:column;gap:6px;flex:1}
+  .sku-name{font-family:var(--serif);font-size:1.45rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--berry);line-height:1.1;margin:0}
+  .prod-name{font-size:.96rem;font-weight:600;color:var(--ink);letter-spacing:0;margin:0}
+  .alias{font-style:italic;color:var(--berry);font-size:.8rem;margin:0}
+  .about{margin:0;color:var(--muted);font-size:.86rem}
+  .price-row{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}
+  .price{font-weight:700;font-size:1.1rem;color:var(--berry)}
+  .offer-note{font-size:.78rem;color:var(--wa);font-weight:600}
+  .sizes{display:grid;grid-template-columns:repeat(auto-fit,minmax(38px,1fr));gap:4px}
+  .size{border:1.5px solid var(--line);background:#fff;border-radius:10px;padding:5px 2px;font-size:.84rem}
+  .size[aria-pressed="true"]{border-color:var(--berry);background:var(--berry);color:#fff}
+  .info .btn{margin-top:auto;padding:9px 14px}
+
+  .detail-view{display:none;padding-top:22px;padding-bottom:40px}
+  body.show-detail #homeView{display:none}
+  body.show-detail #productView{display:block}
+  .back-link{display:inline-flex;border:1.5px solid var(--line);background:var(--card);color:var(--berry);border-radius:999px;padding:7px 16px;font-weight:600;font-size:.9rem;text-decoration:none;margin-bottom:18px}
+  .detail-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:30px;align-items:start}
+  .detail-gallery{background:var(--card);border-radius:24px;overflow:hidden;border:1px solid var(--line);position:relative;aspect-ratio:1/1}
+  .detail-info{background:var(--card);border-radius:24px;padding:24px;border:1px solid var(--line)}
+  .detail-info .sku-name{font-size:1.8rem;margin-bottom:4px}
+  .detail-info h1{font-size:clamp(1.2rem,3vw,1.55rem);font-weight:600;color:var(--ink);margin-bottom:6px}
+  .detail-alias{color:var(--muted);font-size:.9rem;font-style:italic;margin:0 0 12px}
+  .detail-price-box{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;padding:10px 0;border-block:1px solid var(--line);margin:12px 0}
+  .detail-price{font-size:1.6rem;font-weight:800;color:var(--berry)}
+  .detail-mrp{font-size:.9rem;color:var(--wa);font-weight:600}
+  .detail-desc{color:var(--muted);margin:10px 0 16px}
+  .detail-qty{display:flex;align-items:center;gap:10px;margin:12px 0 16px}
+  .detail-qty button{width:34px;height:34px;border-radius:8px;border:1.5px solid var(--line);background:#fff;font-size:1.1rem}
+  .detail-ctas{display:grid;gap:10px;margin-bottom:20px}
+  .spec-box{background:var(--cream);border-radius:16px;padding:15px 16px;border:1px solid var(--line)}
+  .spec-table{width:100%;border-collapse:collapse;font-size:.9rem}
+  .spec-table th,.spec-table td{padding:7px 4px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+  .spec-table th{width:38%;color:var(--muted);font-weight:600}
+  .custom-note{background:#e7f6ec;color:var(--wa);border-radius:12px;padding:10px 14px;font-size:.86rem;font-weight:600;margin-top:10px}
+  .related-title{margin-top:44px}
+
+  .panel{background:var(--card);border-radius:24px;padding:26px;border:1px solid var(--line)}
+  .custom-steps{display:flex;flex-wrap:wrap;gap:10px 22px;margin:0 0 18px;padding:0;list-style:none;font-size:.9rem;font-weight:600;color:var(--berry)}
+  .custom-steps li span{display:inline-grid;place-items:center;width:22px;height:22px;border-radius:50%;background:var(--marigold);color:var(--ink);font-size:.78rem;margin-right:6px}
+  .form{display:grid;grid-template-columns:1fr 1fr;gap:15px}
+  .form .full{grid-column:1/-1}
+  label,legend{display:block;font-weight:600;font-size:.9rem;margin-bottom:5px}
+  fieldset{border:0;margin:0;padding:0}
+  input,select,textarea{width:100%;border:1.5px solid var(--line);border-radius:12px;padding:10px 12px;background:#fff}
+  .swatches{display:flex;flex-wrap:wrap;gap:10px}
+  .swatch{width:36px;height:36px;border-radius:50%;border:2px solid #d9c8be}
+  .swatch[aria-pressed="true"]{box-shadow:0 0 0 3px var(--cream),0 0 0 6px var(--berry)}
+  .hint{font-size:.84rem;color:var(--muted);margin:6px 0 0}
+
+  .story-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:28px;align-items:center}
+  .story-art{border-radius:22px;overflow:hidden;background:#f7e4d6;aspect-ratio:4/3}
+  .story-text p{color:var(--muted);margin:10px 0 0}
+
+  .reviews-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+  .review-card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px;display:flex;flex-direction:column;gap:8px}
+  .stars{color:var(--marigold);letter-spacing:2px}
+  .review-card p{margin:0;font-size:.92rem}
+  .review-meta{margin-top:auto;font-size:.82rem;color:var(--muted)}
+  .review-meta strong{color:var(--berry);display:block}
+
+  .two{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+  table{width:100%;border-collapse:collapse;font-size:.92rem}
+  th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line)}
+  .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;padding:0;margin:18px 0 0;list-style:none;counter-reset:s}
+  .steps li{counter-increment:s;background:var(--card);border-radius:18px;padding:16px;border:1px solid var(--line)}
+  .steps li::before{content:counter(s);display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--marigold);font-weight:700;margin-bottom:8px}
+  details{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:13px 16px;margin-top:10px}
+  summary{font-weight:600;cursor:pointer}
+  details p{color:var(--muted);margin:8px 0 0}
+  footer{margin-top:60px;background:var(--berry-dark);color:#f6e6ea;padding:32px 0 88px}
+  footer h3{color:#fff;font-size:1.35rem}
+  footer a{margin-right:18px}
+
+  .shade{position:fixed;inset:0;background:rgba(30,10,18,.45);z-index:30;opacity:0;pointer-events:none;transition:.2s}
+  .drawer{position:fixed;top:0;right:0;bottom:0;width:min(420px,100%);background:var(--cream);z-index:31;transform:translateX(100%);transition:.25s;visibility:hidden;display:flex;flex-direction:column}
+  body.open .shade{opacity:1;pointer-events:auto}
+  body.open .drawer{transform:none;visibility:visible}
+  body.open{overflow:hidden}
+  .drawer-head{display:flex;justify-content:space-between;align-items:center;padding:16px 18px;border-bottom:1px solid var(--line)}
+  .drawer-body{padding:16px 18px;overflow:auto;flex:1}
+  .x{border:0;background:none;font-size:1.7rem;line-height:1}
+  .row{display:flex;justify-content:space-between;gap:10px;padding:10px 0;border-bottom:1px solid var(--line)}
+  .row small{color:var(--muted);display:block}
+  .qty{display:flex;align-items:center;gap:8px;margin-top:6px}
+  .qty button{width:28px;height:28px;border-radius:8px;border:1.5px solid var(--line);background:#fff}
+  .totals{margin:14px 0}
+  .totals div{display:flex;justify-content:space-between;padding:2px 0}
+  .totals .disc{color:var(--wa);font-weight:600}
+  .totals .total{font-weight:800;font-size:1.15rem;margin-top:6px;padding-top:6px;border-top:1px solid var(--line)}
+  .offer-hint{background:#e7f6ec;color:var(--wa);font-size:.84rem;font-weight:600;padding:8px 12px;border-radius:10px;margin:10px 0}
+  .stack{display:grid;gap:10px}
+  .mobile-bag{display:none}
+  .toast{position:fixed;left:50%;bottom:84px;transform:translateX(-50%);background:var(--ink);color:#fff;padding:9px 16px;border-radius:999px;font-size:.9rem;z-index:40;opacity:0;pointer-events:none;transition:.2s;white-space:nowrap}
+  .toast.show{opacity:1}
+
+  @media (max-width:860px){
+    nav{display:none}
+    .bag-btn{margin-left:auto}
+    .hero,.story-grid,.detail-grid{grid-template-columns:1fr;gap:22px}
+    .hero .art{order:-1}
+    .two,.reviews-grid{grid-template-columns:1fr}
+    .steps{grid-template-columns:1fr 1fr}
+    .grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+    .info{padding:10px}
+    .sku-name{font-size:1.2rem}
+    .mobile-bag.show{display:flex;position:fixed;left:14px;right:14px;bottom:14px;z-index:25;justify-content:space-between;border-radius:999px}
+  }
+  @media (max-width:520px){
+    .form{grid-template-columns:1fr}
+    .panel{padding:18px}
+  }
+</style>
+</head>
+<body>
+
+<div class="bar" id="bar"></div>
+<header>
+  <div class="wrap">
+    <a class="logo" href="#top" id="logoLink">
+      <svg width="28" height="28" viewBox="0 0 32 32"><circle cx="16" cy="16" r="11" fill="none" stroke="#7a1f45" stroke-width="6"/><circle cx="16" cy="16" r="11" fill="none" stroke="#e8a33d" stroke-width="2" stroke-dasharray="2 5"/></svg>
+      <span data-brand></span>
+    </a>
+    <nav>
+      <a href="#shop">Shop</a>
+      <a href="#custom">Custom set</a>
+      <a href="#story">Our story</a>
+      <a href="#sizes">Size guide</a>
+      <a href="#help">Help</a>
+    </nav>
+    <button class="bag-btn" data-open>Bag <b data-count>0</b></button>
+  </div>
+</header>
+
+<main id="homeView">
+  <div id="top"></div>
+  <div class="wrap hero">
+    <div>
+      <span class="eyebrow">Handcrafted in India</span>
+      <h1>Bangles made to match <em>your</em> outfit</h1>
+      <p>Pick a ready set or choose your own colours. Order in a minute on WhatsApp.</p>
+      <div class="ctas">
+        <a class="btn" href="#shop">Shop collection</a>
+        <a class="btn ghost" href="#custom">Customise a set</a>
+      </div>
+    </div>
+    <div class="art" id="heroArt"></div>
+  </div>
+
+  <div class="highlights" id="highlights"></div>
+
+  <section id="shop" class="wrap">
+    <h2>Our collection</h2>
+    <p class="sub">Filter by category, occasion, or budget — tap any set to see full details.</p>
+    <div class="chips" id="filters"></div>
+    <div class="grid" id="grid"></div>
+  </section>
+
+  <section id="custom" class="wrap">
+    <div class="panel">
+      <h2>Design your own set</h2>
+      <p class="sub">Tell us what you want. Any customisation available on request.</p>
+      <ol class="custom-steps">
+        <li><span>1</span>Pick your colours</li>
+        <li><span>2</span>Choose size &amp; count</li>
+        <li><span>3</span>We handcraft it for you</li>
+      </ol>
+      <div class="form">
+        <div><label for="cSize">Bangle size</label><select id="cSize"></select></div>
+        <div><label for="cCount">Number of bangles</label><select id="cCount"><option>6</option><option selected>12</option><option>14</option><option>24</option><option>Not sure</option></select></div>
+        <fieldset class="full"><legend>Colours (up to 3)</legend><div class="swatches" id="swatches"></div><p class="hint" id="picked">No colour picked yet</p></fieldset>
+        <div><label for="cEvent">Occasion</label><select id="cEvent"><option>Wedding</option><option>Haldi / Mehendi</option><option>Festival</option><option>Gift</option><option>Daily wear</option></select></div>
+        <div><label for="cDate">Needed by (optional)</label><input id="cDate" type="date"></div>
+        <div class="full"><label for="cNote">Anything else? (optional)</label><textarea id="cNote" rows="2" placeholder="Design idea, name to add..."></textarea></div>
+        <div class="full">
+          <a class="btn wa" id="customSend" target="_blank" rel="noopener" href="#">Ask on WhatsApp</a>
+          <p class="hint">You can attach a photo of your outfit in the chat.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="story" class="wrap">
+    <div class="panel story-grid">
+      <div class="story-art" id="storyArt"></div>
+      <div class="story-text">
+        <span class="eyebrow">Our Story</span>
+        <h2 id="storyHeading"></h2>
+        <p id="storyText"></p>
+      </div>
+    </div>
+  </section>
+
+  <section id="reviews" class="wrap">
+    <h2>Loved by our customers</h2>
+    <p class="sub">Words from happy buyers.</p>
+    <div class="reviews-grid" id="reviewsGrid"></div>
+  </section>
+
+  <section id="sizes" class="wrap">
+    <h2>Size guide</h2>
+    <p class="sub">Take a bangle that fits you well. Measure straight across the inside.</p>
+    <div class="two">
+      <div class="panel">
+        <table>
+          <tr><th>Size</th><th>Inside width (mm)</th><th>Inches</th></tr>
+          <tr><td>2.2</td><td>54.0</td><td>2⅛</td></tr>
+          <tr><td>2.4</td><td>57.2</td><td>2¼</td></tr>
+          <tr><td>2.6</td><td>60.3</td><td>2⅜</td></tr>
+          <tr><td>2.8</td><td>63.5</td><td>2½</td></tr>
+          <tr><td>2.10</td><td>66.7</td><td>2⅝</td></tr>
+        </table>
+      </div>
+      <div class="panel">
+        <h3>Still not sure?</h3>
+        <p class="sub">Send us a photo of your bangle next to a ruler and we will tell you the size.</p>
+        <a class="btn wa" id="sizeHelp" target="_blank" rel="noopener" href="#">Get size help</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="help" class="wrap">
+    <h2>How ordering works</h2>
+    <ol class="steps">
+      <li><strong>Add to bag</strong><br>Pick your design and size.</li>
+      <li><strong>Send on WhatsApp</strong><br>Your order is typed for you.</li>
+      <li><strong>Pay by UPI</strong><br>After we confirm your order.</li>
+      <li><strong>Delivery</strong><br>We pack and send it to you.</li>
+    </ol>
+    <div id="faqs" style="margin-top:20px"></div>
+  </section>
+</main>
+
+<main id="productView" class="wrap detail-view">
+  <button class="back-link" type="button" id="backToShop">← Back to collection</button>
+  <div id="detailContent"></div>
+  <section class="related-title">
+    <h2>More from our collection</h2>
+    <p class="sub">Explore other handmade sets.</p>
+    <div class="grid" id="relatedGrid"></div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <h3 data-brand></h3>
+    <p id="footCity"></p>
+    <p id="footLinks"></p>
+    <small>© <span id="year"></span> <span data-brand></span> · Handmade with love</small>
+  </div>
+</footer>
+
+<button class="btn mobile-bag" id="mobileBag" data-open><span>View bag (<span data-count>0</span>)</span><span id="mobileTotal"></span></button>
+
+<div class="shade" data-close></div>
+<aside class="drawer">
+  <div class="drawer-head"><h2>Your bag</h2><button class="x" data-close>×</button></div>
+  <div class="drawer-body">
+    <div id="lines"></div>
+    <div id="checkout" hidden>
+      <div id="offerHint" class="offer-hint" hidden></div>
+      <div class="totals">
+        <div><span>Items</span><span id="sub"></span></div>
+        <div id="discRow" class="disc" hidden><span id="discLabel"></span><span id="discVal"></span></div>
+        <div><span>Shipping</span><span id="ship"></span></div>
+        <div class="total"><span>Total</span><span id="total"></span></div>
+      </div>
+      <div class="stack">
+        <input id="oName" placeholder="Your name" autocomplete="name">
+        <textarea id="oAddr" rows="3" placeholder="Delivery address with PIN code" autocomplete="street-address"></textarea>
+        <a class="btn wa block" id="orderSend" target="_blank" rel="noopener" href="#">Send order on WhatsApp</a>
+      </div>
+    </div>
+  </div>
+</aside>
+<div class="toast" id="toast"></div>
+
+<script>
+const SHOP = {
+  brandName: "d_craft_corner",
+  whatsapp: "919773299178",
+  instagram: "d_craft_corner",
+  city: "Godhra",
+  shippingFee: 100,
+  freeShippingAbove: 2000,
+  offers: [{min:1000,percent:5},{min:1500,percent:10},{min:2000,percent:15}],
+  heroPhoto: "",
+  bangleSizes: ["2.2","2.4","2.6","2.8","2.10"],
+  highlights: ["100% Handmade","Sizes 2.2 to 2.10","Easy Size Exchange","Order on WhatsApp"],
+  story: {
+    heading: "Crafted by hand, made for your special moments",
+    text: "Every bangle set from d_craft_corner in Godhra is wrapped and finished with care to match your outfit and celebrate Indian traditions."
+  },
+  products: [
+    {
+      sku: "NEELAM",
+      name: "Royal Blue Mirror Set",
+      alias: "Neelam [Royal blue colour, Aaina]",
+      category: "Bangles", occasion: "Festive", price: 1700, sizes: true,
+      about: "Royal blue thread bangles decorated with gold ring zari, sequence, diamond mirror work and white bead detailing.",
+      photoFile: "royal-blue-mirror.jpg.png",
+      details: {
+        netQuantity: "14 bangles",
+        colour: "Royal blue",
+        work: "Moti, sequence, mirror and kundan",
+        material: "Cotton thread on acrylic base",
+        bestFor: "Saree, choli, Indo-western & most of the ethnic outfits",
+        customisation: "Any customisation available on request",
+        care: "Keep them dry",
+        shipping: "Customised sets are dispatched within 8–10 working days.",
+        shippingCharge: "₹100"
+      }
+    },
+    {name:"Rani Pink Elephant Set",category:"Bangles",occasion:"Wedding",price:0,sizes:true,about:"Magenta thread bangles featuring hand-embroidered white elephants, green accents and pearl borders.",photoFile:"rani-pink-elephant.jpg.png"},
+    {name:"Blue Peacock Mirror Set",category:"Bangles",occasion:"Festive",price:0,sizes:true,about:"Deep blue bangles with a mirror-work peacock motif, pearl lines and classic diamond borders.",photoFile:"blue-peacock-mirror.jpg.png"},
+    {name:"Pink Peacock Mirror Set",category:"Bangles",occasion:"Wedding",price:0,sizes:true,about:"Bright pink bangles with an embroidered blue-gold peacock, diamond mirrors and festive thread work.",photoFile:"pink-peacock-mirror.jpg.png"},
+    {name:"Kaudi & Mirror Mix Set",category:"Bangles",occasion:"Daily wear",price:0,sizes:true,about:"A playful stack of multicolour bangles with mirrors, embroidery and natural cowrie shells.",photoFile:"kaudi-mirror-mix.jpg.png"},
+    {name:"Black Kaudi Silver Set",category:"Bangles",occasion:"Festive",price:0,sizes:true,about:"Bold black bangles with silver beads, mirrors and cowrie shells for a festive Indo-western look.",photoFile:"black-kaudi-silver.jpg.png"},
+    {name:"Royal Purple Mirror Set",category:"Bangles",occasion:"Wedding",price:0,sizes:true,about:"Purple thread bangles with antique gold diamond mirrors and round kundan-style motifs.",photoFile:"royal-purple-mirror.jpg.png"},
+    {name:"Cream Bloom Set",category:"Bangles",occasion:"Festive",price:0,sizes:true,about:"Off-white bangles with colourful bead rings, mirror-work arcs and embroidered green leaves.",photoFile:"cream-bloom-set.jpg.png"},
+    {name:"Blue & Pink Wave Set",category:"Bangles",occasion:"Festive",price:0,sizes:true,about:"Contrasting royal blue and pink bangles with silver wave thread and diamond mirror borders.",photoFile:"blue-pink-wave.jpg.png"},
+    {name:"Green Swan Heritage Set",category:"Bangles",occasion:"Wedding",price:0,sizes:true,about:"Emerald green and maroon bangles featuring embroidered swans and birds with gold coin borders.",photoFile:"green-swan-heritage.jpg.png"},
+    {name:"Red Green Elephant Set",category:"Bangles",occasion:"Haldi",price:0,sizes:true,about:"Red and green festive bangles with embroidered elephants, mirrors and cute white bead clusters.",photoFile:"red-green-elephant.jpg.png"},
+    {name:"Ivory Teal Mirror Set",category:"Bangles",occasion:"Festive",price:0,sizes:true,about:"Cream and teal bangles with colourful rings, mirror flowers and green leaf motifs.",photoFile:"ivory-teal-mirror.jpg.png"},
+    {name:"Pink Purple Kaudi Charm Set",category:"Bangles",occasion:"Festive",price:0,sizes:true,about:"Magenta, purple and white bangles with mirror work, paired with playful pink pom-poms, cowrie shells and cute animal charms.",photoFile:"pink-purple-kaudi-charms.jpg.png"},
+    {name:"Marigold Red Paisley Set",category:"Bangles",occasion:"Festive",price:0,sizes:true,about:"Marigold yellow, red and ivory bangles featuring embroidered paisley motifs, diamond mirrors and white pearl borders.",photoFile:"marigold-red-paisley.jpg.png"},
+    {name:"Navy Multicolor Mirror Set",category:"Bangles",occasion:"Festive",price:0,sizes:true,about:"Navy blue bangles featuring colourful mirror diamonds, pink-white lotus motifs and gold bead borders.",photoFile:"navy-multicolor-mirror.jpg.png"},
+    {name:"Rani Pink Bird & Elephant Set",category:"Bangles",occasion:"Wedding",price:0,sizes:true,about:"Rani pink bangles featuring hand-embroidered elephants and a green bird motif, framed by diamond mirrors, traditional threadwork and pearl trim.",photoFile:"rani-pink-bird-elephant.jpg.png"}
+  ],
+  reviews: [
+    {name:"Customer Name",item:"Royal Blue Mirror Set",rating:5,text:"Matched my outfit perfectly! Great finishing and quick delivery."},
+    {name:"Customer Name",item:"Rani Pink Elephant Set",rating:5,text:"Very neat handwork and super comfortable to wear all day."},
+    {name:"Customer Name",item:"Green Swan Heritage Set",rating:5,text:"Loved the colours and packaging. Will definitely order again."}
+  ],
+  faqs: [
+    ["How do I pay?","Send your order on WhatsApp. We confirm it and share our UPI QR code."],
+    ["When will my order ship?","Ready sets ship in 2 to 4 working days. Custom sets take 8 to 10 working days."],
+    ["Can I customise any set?","Yes, any design can be customised on request as per your outfit and colour choice."],
+    ["How do I care for my bangles?","Keep them dry and away from water and perfume."]
+  ],
+  customColours: [["Red","#c62828"],["Maroon","#7b1f36"],["Pink","#e91e63"],["Orange","#ef6c00"],["Yellow","#f9a825"],["Gold","#c9a227"],["Green","#2e7d32"],["Teal","#00796b"],["Blue","#1565c0"],["Purple","#6a1b9a"],["Black","#212121"],["White","#ffffff"]]
+};
+
+const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
+const rupee=n=>"₹"+Math.round(n).toLocaleString("en-IN");
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+let number=SHOP.whatsapp.replace(/\D/g,"").replace(/^0+/,""); if(number.length===10) number="91"+number;
+const sortedOffers=[...(SHOP.offers||[])].sort((a,b)=>a.min-b.min);
+const maxOffer=sortedOffers.length?sortedOffers[sortedOffers.length-1]:null;
+
+/* IMAGE LOADER - tries jsDelivr, raw GitHub, wsrv.nl with exact filenames */
+function imgUrlsFor(file){
+  return [
+    `https://cdn.jsdelivr.net/gh/solankirajnikant1080-cell/my-store@main/${file}`,
+    `https://raw.githubusercontent.com/solankirajnikant1080-cell/my-store/main/${file}`,
+    `https://wsrv.nl/?url=raw.githubusercontent.com/solankirajnikant1080-cell/my-store/main/${file}`
+  ];
+}
+function imgHTML(p){
+  const list = imgUrlsFor(p.photoFile);
+  return `<img src="${esc(list[0])}" alt="${esc(p.name)}" data-rest="${esc(list.slice(1).join('|'))}" onerror="window.__nextImg(this)">`;
+}
+window.__nextImg=function(img){
+  const rest=(img.dataset.rest||"").split("|").filter(Boolean);
+  if(rest.length){
+    img.src=rest.shift();
+    img.dataset.rest=rest.join("|");
+  } else {
+    img.onerror=null;
+    img.style.opacity="0.15";
+  }
+};
+
+document.title=SHOP.brandName+" | Handmade Bangles & Jewellery";
+$$("[data-brand]").forEach(e=>e.textContent=SHOP.brandName);
+const barItems=sortedOffers.map(o=>`<span><b>${o.percent}% off</b> above ${rupee(o.min)}</span>`);
+if(SHOP.freeShippingAbove) barItems.push(`<span>Free shipping above <b>${rupee(SHOP.freeShippingAbove)}</b></span>`);
+$("#bar").innerHTML=barItems.length?barItems.join(""):`<span>Order on WhatsApp · Pay by UPI</span>`;
+
+$("#heroArt").innerHTML = SHOP.heroPhoto
+  ? `<img src="${esc(SHOP.heroPhoto)}" alt="${esc(SHOP.brandName)}">`
+  : `<div style="display:grid;place-items:center;height:100%;padding:20px;text-align:center;color:var(--muted)"><div><div style="font-size:2.5rem">🪀</div><strong style="color:var(--berry)">Handmade with love</strong></div></div>`;
+
+$("#highlights").innerHTML=SHOP.highlights.map(h=>`<span>${esc(h)}</span>`).join("");
+$("#storyHeading").textContent=SHOP.story.heading;
+$("#storyText").textContent=SHOP.story.text;
+$("#storyArt").innerHTML=`<div style="display:grid;place-items:center;height:100%;color:var(--muted)">Crafted in ${SHOP.city}</div>`;
+$("#reviewsGrid").innerHTML=SHOP.reviews.map(r=>`<article class="review-card"><div class="stars">${"★".repeat(r.rating)}</div><p>"${esc(r.text)}"</p><div class="review-meta"><strong>${esc(r.name)}</strong><span>${esc(r.item)}</span></div></article>`).join("");
+$("#faqs").innerHTML=SHOP.faqs.map(([q,a])=>`<details><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join("");
+$("#footCity").textContent=`Based in ${SHOP.city}, India`;
+$("#footLinks").innerHTML=`<a href="https://wa.me/${number}" target="_blank" rel="noopener">WhatsApp</a><a href="https://instagram.com/${SHOP.instagram}" target="_blank" rel="noopener">Instagram</a>`;
+$("#year").textContent=new Date().getFullYear();
+
+const picked={};
+let filter="All";
+function matchFilter(p){
+  if(filter==="All") return true;
+  if(filter==="Under ₹600") return p.price>0 && p.price<=600;
+  return p.category===filter || p.occasion===filter;
+}
+function cardHTML(p,i,isRelated=false){
+  const hasPrice=p.price>0;
+  return `
+  <article class="card" data-card="${i}">
+    <div class="pic">
+      ${imgHTML(p)}
+      ${p.occasion?`<span class="occ-tag">${esc(p.occasion)}</span>`:""}
+    </div>
+    <div class="info">
+      ${p.sku?`<div class="sku-name">${esc(p.sku)}</div>`:""}
+      <h3 class="prod-name">${esc(p.name)}</h3>
+      ${p.alias?`<p class="alias">${esc(p.alias)}</p>`:""}
+      <p class="about">${esc(p.about)}</p>
+      <div class="price-row">
+        ${hasPrice?`<span class="price">${rupee(p.price)}</span>${maxOffer?`<span class="offer-note">With offer: ${rupee(p.price*(1-maxOffer.percent/100))}</span>`:""}`:`<span class="offer-note" style="color:var(--berry)">Price on WhatsApp</span>`}
+      </div>
+      ${!isRelated&&p.sizes?`<div class="sizes">${SHOP.bangleSizes.map(s=>`<button class="size" type="button" data-i="${i}" data-size="${esc(s)}" aria-pressed="${picked[i]===s}">${esc(s)}</button>`).join("")}</div>`:""}
+      ${!isRelated?(hasPrice?`<button class="btn" type="button" data-add="${i}">Add to bag</button>`:`<button class="btn wa" type="button" data-ask="${i}">Ask price on WhatsApp</button>`):`<button class="btn ghost" type="button" data-open-detail="${i}">View details</button>`}
+    </div>
+  </article>`;
+}
+function renderProducts(){
+  const cats=[...new Set(SHOP.products.map(p=>p.category))];
+  const occs=[...new Set(SHOP.products.map(p=>p.occasion).filter(Boolean))];
+  const chips=[...new Set(["All",...cats,...occs,"Under ₹600"])];
+  $("#filters").innerHTML=chips.map(c=>`<button class="chip" type="button" data-filter="${esc(c)}" aria-pressed="${c===filter}">${esc(c)}</button>`).join("");
+  const shown=SHOP.products.map((p,i)=>({p,i})).filter(({p})=>matchFilter(p));
+  $("#grid").innerHTML=shown.length?shown.map(({p,i})=>cardHTML(p,i,false)).join(""):`<p class="sub">No items in this filter yet.</p>`;
+}
+
+let currentIdx=0, detailSize="", detailQty=1;
+function openProduct(i){
+  currentIdx=Number(i); detailSize=picked[currentIdx]||""; detailQty=1;
+  document.body.classList.add("show-detail");
+  window.scrollTo({top:0,behavior:"smooth"});
+  renderDetail();
+}
+function closeProduct(){ document.body.classList.remove("show-detail"); window.scrollTo({top:0,behavior:"smooth"}); }
+function renderDetail(){
+  const p=SHOP.products[currentIdx]; if(!p) return;
+  const hasPrice=p.price>0; const d=p.details||{};
+  const details={
+    netQuantity:d.netQuantity||"Set of handmade bangles",
+    colour:d.colour||"As shown in photo",
+    work:d.work||"Moti, sequence, mirror and kundan",
+    material:d.material||"Cotton thread on acrylic base",
+    bestFor:d.bestFor||"Ethnic, festive & wedding outfits",
+    customisation:d.customisation||"Any customisation available on request",
+    care:d.care||"Keep them dry",
+    shipping:d.shipping||"Customised sets are dispatched within 8–10 working days.",
+    shippingCharge:d.shippingCharge||rupee(SHOP.shippingFee)
+  };
+  const offerPrice=hasPrice&&maxOffer?p.price*(1-maxOffer.percent/100):null;
+  $("#detailContent").innerHTML=`
+    <div class="detail-grid">
+      <div class="detail-gallery">
+        ${imgHTML(p)}
+        ${p.occasion?`<span class="occ-tag">${esc(p.occasion)}</span>`:""}
+      </div>
+      <div class="detail-info">
+        ${p.sku?`<div class="sku-name">${esc(p.sku)}</div>`:""}
+        <h1>${esc(p.name)}</h1>
+        ${p.alias?`<p class="detail-alias">${esc(p.alias)}</p>`:""}
+        <div class="detail-price-box">
+          ${hasPrice?`<span class="detail-price">${rupee(p.price)}</span>${offerPrice?`<span class="detail-mrp">With offer: ${rupee(offerPrice)} (${maxOffer.percent}% off)</span>`:""}`:`<span class="detail-price" style="font-size:1.2rem">Price on WhatsApp</span>`}
+        </div>
+        <p class="detail-desc">${esc(p.about)}</p>
+        <div class="custom-note">✦ ${esc(details.customisation)}</div>
+        ${p.sizes?`
+          <div style="margin-top:14px">
+            <label>Select bangle size</label>
+            <div class="sizes" id="detailSizes" style="margin-top:6px">
+              ${SHOP.bangleSizes.map(s=>`<button class="size" type="button" data-detail-size="${esc(s)}" aria-pressed="${detailSize===s}">${esc(s)}</button>`).join("")}
+            </div>
+          </div>`:""}
+        <div class="detail-qty">
+          <label style="margin:0">Quantity:</label>
+          <button type="button" data-dqty="-1">−</button><span id="detailQtyVal">${detailQty}</span><button type="button" data-dqty="1">+</button>
+        </div>
+        <div class="detail-ctas">
+          ${hasPrice?`<button class="btn block" type="button" id="detailAddBtn">Add to bag</button><a class="btn wa block" id="detailOrderWa" target="_blank" rel="noopener" href="#">Order on WhatsApp</a>`:`<a class="btn wa block" id="detailAskWa" target="_blank" rel="noopener" href="#">Ask price on WhatsApp</a>`}
+          <a class="btn ghost block" id="detailGeneralWa" target="_blank" rel="noopener" href="#">Chat with us on WhatsApp</a>
+        </div>
+        <div class="spec-box">
+          <table class="spec-table">
+            ${p.sku?`<tr><th>SKU</th><td>${esc(p.sku)}</td></tr>`:""}
+            <tr><th>Net quantity</th><td>${esc(details.netQuantity)}</td></tr>
+            <tr><th>Colour</th><td>${esc(details.colour)}</td></tr>
+            <tr><th>Work</th><td>${esc(details.work)}</td></tr>
+            <tr><th>Material</th><td>${esc(details.material)}</td></tr>
+            <tr><th>Best for</th><td>${esc(details.bestFor)}</td></tr>
+            <tr><th>Customisation</th><td>${esc(details.customisation)}</td></tr>
+            <tr><th>Care</th><td>${esc(details.care)}</td></tr>
+            <tr><th>Shipping</th><td>${esc(details.shipping)}<br>Charge: ${esc(details.shippingCharge)}</td></tr>
+          </table>
+        </div>
+      </div>
+    </div>`;
+  const waHref=m=>`https://wa.me/${number}?text=${encodeURIComponent(m)}`;
+  const base=`Hi ${SHOP.brandName}! I am interested in "${p.name}"${p.sku?` [SKU: ${p.sku}]`:""}${detailSize?` (Size ${detailSize})`:""} x ${detailQty}.`;
+  if($("#detailGeneralWa")) $("#detailGeneralWa").href=waHref(base);
+  const askMsg=hasPrice?`Hi ${SHOP.brandName}! I want to order:\n1. ${p.name}${p.sku?` [SKU: ${p.sku}]`:""}${detailSize?` (Size ${detailSize})`:""} x ${detailQty} = ${rupee(p.price*detailQty)}`:`Hi ${SHOP.brandName}! I want to know the price of "${p.name}"${p.sku?` [SKU: ${p.sku}]`:""}.`;
+  if($("#detailOrderWa")) $("#detailOrderWa").href=waHref(askMsg);
+  if($("#detailAskWa")) $("#detailAskWa").href=waHref(askMsg);
+  if($("#detailAddBtn")) $("#detailAddBtn").onclick=()=>{
+    if(p.sizes&&!detailSize) return toast("Pick a size first");
+    const line=bag.find(l=>l.name===p.name&&l.size===detailSize);
+    if(line) line.qty+=detailQty; else bag.push({name:p.name,sku:p.sku||"",size:detailSize,qty:detailQty});
+    renderBag(); toast("Added to bag"); openBag(true);
+  };
+  const rel=SHOP.products.map((prod,idx)=>({prod,idx})).filter(({idx})=>idx!==currentIdx).slice(0,4);
+  $("#relatedGrid").innerHTML=rel.map(({prod,idx})=>cardHTML(prod,idx,true)).join("");
+}
+
+let bag=[];
+try{bag=JSON.parse(localStorage.getItem("bag")||"[]").filter(l=>SHOP.products.some(p=>p.name===l.name&&p.price>0));}catch(e){}
+const priceOf=l=>{const p=SHOP.products.find(p=>p.name===l.name);return p&&p.price>0?p.price:0;};
+function totals(){
+  const sub=bag.reduce((s,l)=>s+priceOf(l)*l.qty,0);
+  let activeOffer=null; for(const o of sortedOffers){if(sub>=o.min) activeOffer=o;}
+  const nextOffer=sortedOffers.find(o=>sub<o.min)||null;
+  const discount=activeOffer?Math.round(sub*activeOffer.percent/100):0;
+  const afterDisc=sub-discount;
+  const free=SHOP.freeShippingAbove&&afterDisc>=SHOP.freeShippingAbove;
+  const ship=!sub||free?0:SHOP.shippingFee;
+  return {sub,activeOffer,nextOffer,discount,ship,total:afterDisc+ship};
+}
+const waLink=m=>`https://wa.me/${number}?text=${encodeURIComponent(m)}`;
+function orderMessage(){
+  const t=totals();
+  const items=bag.map((l,i)=>`${i+1}. ${l.name}${l.sku?` [${l.sku}]`:""}${l.size?` (size ${l.size})`:""} x ${l.qty} = ${rupee(priceOf(l)*l.qty)}`);
+  const lines=[`Hi ${SHOP.brandName}! I want to order:`,"",...items,"",`Items: ${rupee(t.sub)}`];
+  if(t.discount>0) lines.push(`Offer (${t.activeOffer.percent}% off): -${rupee(t.discount)}`);
+  lines.push(`Shipping: ${t.ship?rupee(t.ship):"Free"}`,`Total: ${rupee(t.total)}`,"",`Name: ${$("#oName").value.trim()}`,`Address: ${$("#oAddr").value.trim()}`);
+  return lines.join("\n");
+}
+function customMessage(){
+  return [`Hi ${SHOP.brandName}! I want a custom set.`,"",`Size: ${$("#cSize").value}`,`Bangles: ${$("#cCount").value}`,`Colours: ${colours.join(", ")||"Please suggest"}`,`Occasion: ${$("#cEvent").value}`,$("#cDate").value?`Needed by: ${$("#cDate").value.split("-").reverse().join("-")}`:"",$("#cNote").value.trim()?`Note: ${$("#cNote").value.trim()}`:""].filter((l,i)=>i===1||l).join("\n");
+}
+function refreshLinks(){
+  $("#orderSend").href=waLink(orderMessage());
+  $("#customSend").href=waLink(customMessage());
+  $("#sizeHelp").href=waLink(`Hi ${SHOP.brandName}! I need help to find my bangle size.`);
+}
+function renderBag(){
+  try{localStorage.setItem("bag",JSON.stringify(bag));}catch(e){}
+  const t=totals(),count=bag.reduce((s,l)=>s+l.qty,0);
+  $$("[data-count]").forEach(e=>e.textContent=count);
+  $("#mobileBag").classList.toggle("show",count>0);
+  $("#mobileTotal").textContent=rupee(t.total);
+  $("#checkout").hidden=!count;
+  $("#lines").innerHTML=count?bag.map((l,i)=>`<div class="row"><div><strong>${esc(l.name)}</strong>${l.sku?`<small>${esc(l.sku)}</small>`:""}${l.size?`<small>Size ${esc(l.size)}</small>`:""}<div class="qty"><button data-qty="${i}" data-d="-1">−</button><span>${l.qty}</span><button data-qty="${i}" data-d="1">+</button></div></div><strong>${rupee(priceOf(l)*l.qty)}</strong></div>`).join(""):"<p>Your bag is empty.</p>";
+  $("#sub").textContent=rupee(t.sub);
+  $("#discRow").hidden=t.discount<=0;
+  if(t.discount>0){$("#discLabel").textContent=`Offer (${t.activeOffer.percent}% off)`;$("#discVal").textContent="-"+rupee(t.discount);}
+  const hint=$("#offerHint");
+  if(t.nextOffer){hint.hidden=false;hint.textContent=`Add ${rupee(t.nextOffer.min-t.sub)} more to unlock ${t.nextOffer.percent}% off!`;}
+  else if(t.activeOffer){hint.hidden=false;hint.textContent=`Yay! You unlocked ${t.activeOffer.percent}% off!`;}
+  else hint.hidden=true;
+  $("#ship").textContent=t.ship?rupee(t.ship):"Free";
+  $("#total").textContent=rupee(t.total);
+  refreshLinks();
+}
+
+const colours=[];
+$("#cSize").innerHTML=SHOP.bangleSizes.map(s=>`<option${s==="2.6"?" selected":""}>${esc(s)}</option>`).join("")+"<option>Not sure</option>";
+$("#swatches").innerHTML=SHOP.customColours.map(([n,c])=>`<button type="button" class="swatch" style="background:${esc(c)}" data-colour="${esc(n)}" title="${esc(n)}" aria-pressed="false"></button>`).join("");
+
+let toastTimer;
+function toast(msg){const el=$("#toast");el.textContent=msg;el.classList.add("show");clearTimeout(toastTimer);toastTimer=setTimeout(()=>el.classList.remove("show"),1800);}
+function openBag(open){document.body.classList.toggle("open",open);}
+
+document.addEventListener("click",e=>{
+  const el=e.target.closest("button, a, .shade, .card");
+  if(!el) return;
+  const d=el.dataset;
+  if("open" in d) openBag(true);
+  else if("close" in d) openBag(false);
+  else if(el.id==="backToShop"||el.id==="logoLink"){
+    if(el.id==="backToShop"||document.body.classList.contains("show-detail")){e.preventDefault();closeProduct();}
+    return;
+  }
+  else if("openDetail" in d) openProduct(d.openDetail);
+  else if(d.filter){filter=d.filter;renderProducts();}
+  else if(d.detailSize){detailSize=d.detailSize;picked[currentIdx]=detailSize;$$("#detailSizes .size").forEach(b=>b.setAttribute("aria-pressed",b.dataset.detailSize===detailSize));}
+  else if("dqty" in d){detailQty=Math.max(1,detailQty+Number(d.dqty));const q=$("#detailQtyVal");if(q)q.textContent=detailQty;}
+  else if(d.size){picked[d.i]=d.size;[...el.parentElement.children].forEach(b=>b.setAttribute("aria-pressed",b===el));}
+  else if("ask" in d){const p=SHOP.products[d.ask];const sz=p.sizes?picked[d.ask]:"";window.open(waLink(`Hi ${SHOP.brandName}! I want to know the price of "${p.name}"${p.sku?` [${p.sku}]`:""}${sz?` (Size ${sz})`:""}.`),"_blank");}
+  else if(d.add){
+    const p=SHOP.products[d.add],sz=p.sizes?picked[d.add]:"";
+    if(p.sizes&&!sz) return toast("Pick a size first");
+    const line=bag.find(l=>l.name===p.name&&l.size===sz);
+    if(line) line.qty++; else bag.push({name:p.name,sku:p.sku||"",size:sz,qty:1});
+    renderBag(); toast("Added to bag");
+  }
+  else if(d.qty){bag[d.qty].qty+=Number(d.d);if(bag[d.qty].qty<1)bag.splice(d.qty,1);renderBag();}
+  else if(d.colour){
+    const at=colours.indexOf(d.colour);
+    if(at>-1)colours.splice(at,1); else if(colours.length<3)colours.push(d.colour); else return toast("Up to 3 colours");
+    el.setAttribute("aria-pressed",at===-1);
+    $("#picked").textContent=colours.join(", ")||"No colour picked yet";
+    refreshLinks();
+  }
+  else if(el.id==="orderSend"){
+    if(!$("#oName").value.trim()||!$("#oAddr").value.trim()){e.preventDefault();toast("Add your name and address");}
+  }
+  else if(d.card!==undefined) openProduct(d.card);
+});
+document.addEventListener("input",refreshLinks);
+
+renderProducts();
+renderBag();
+</script>
+</body>
+</html>
